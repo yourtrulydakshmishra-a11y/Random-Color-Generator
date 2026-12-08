@@ -1,0 +1,32 @@
+body{
+    background-color: peachpuff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.box{
+  display: grid;
+  place-items: center;
+  height: 10vh; 
+  margin-top: 400px;
+  background-color: whitesmoke;
+  width: 500px;
+  height: 200px;
+  border-radius: 20px;
+  justify-content: center;
+  margin-left: 700px;
+}
+
+button{
+    width: 70px;
+    height: 30px;
+    background-color: rgb(212, 91, 91);
+    border-radius: 5px;
+    font-style:italic;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: red;
+    font-size: 20px;
+    box-sizing: 70px;
+}
